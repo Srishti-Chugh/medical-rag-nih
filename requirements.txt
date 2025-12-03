@@ -1,0 +1,13 @@
+pandas
+tqdm
+Pillow
+numpy
+scikit-learn
+faiss-cpu
+torch
+torchvision
+transformers
+sentence-transformers
+llama-cpp-python
+streamlit
+python-dotenv
